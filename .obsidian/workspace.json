@@ -1,0 +1,205 @@
+{
+  "main": {
+    "id": "93d9a72e538914a0",
+    "type": "split",
+    "children": [
+      {
+        "id": "73f996e18bc8241f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "16777ff82d49219d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "papers/ai-assisted-requirements-engineering-2604.15222.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "ai-assisted-requirements-engineering-2604.15222"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "e64b7e0992d398a5",
+    "type": "split",
+    "children": [
+      {
+        "id": "1aab59e17f18975a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1de49a0da536119f",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "1937236fd75b4490",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "3c5d2cda34ee28b8",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "64aaa5b7b813df83",
+    "type": "split",
+    "children": [
+      {
+        "id": "654e69e0a96bb963",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5c5610514de65fdd",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "RAG Benchmark - Before & After Embedding Upgrade.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for RAG Benchmark - Before & After Embedding Upgrade"
+            }
+          },
+          {
+            "id": "2c22c74f38a24e9c",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "RAG Benchmark - Before & After Embedding Upgrade.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from RAG Benchmark - Before & After Embedding Upgrade"
+            }
+          },
+          {
+            "id": "d6c8465a141570c8",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "7be051cb0b7ee5e5",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "b93eebd4dbf23224",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "RAG Benchmark - Before & After Embedding Upgrade.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of RAG Benchmark - Before & After Embedding Upgrade"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "16777ff82d49219d",
+  "lastOpenFiles": [
+    "embedding-model-quality.md",
+    "QFA Pipeline - Test Suite.md",
+    "papers/ai-assisted-requirements-engineering-2604.15222.md",
+    "papers",
+    "untitled folder",
+    "short-content-pipeline.md",
+    "knowledge-graph-deep-dive.md",
+    "rag-benchmark-before-after.md",
+    "rag-pipeline-deep-dive.md",
+    "Embedding Model Quality & RAG.md",
+    "QFA Knowledge Graph — End to End.md",
+    "QFA RAG Pipeline — Ingestion and Querying.md",
+    "RAG Benchmark - Before & After Embedding Upgrade.md",
+    "QFA Short-Form Content Pipeline.md",
+    "QFA Pipeline — Full Implementation Deep Dive.md",
+    "Welcome.md"
+  ]
+}
