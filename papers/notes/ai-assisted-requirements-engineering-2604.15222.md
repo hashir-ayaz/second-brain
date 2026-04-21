@@ -1,3 +1,5 @@
+- [ ] Read
+
 # AI-Assisted Requirements Engineering: What This Paper Actually Teaches
 
 Source paper: [AI-Assisted Requirements Engineering: An Empirical Evaluation Relative to Expert Judgment](https://arxiv.org/pdf/2604.15222)

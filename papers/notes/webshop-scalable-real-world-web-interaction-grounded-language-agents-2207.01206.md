@@ -1,3 +1,5 @@
+- [ ] Read
+
 # WebShop: Towards Scalable Real-World Web Interaction with Grounded Language Agents
 
 **Paper:** Yao, Chen, Yang, Narasimhan — Princeton NLP Group  

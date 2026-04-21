@@ -1,3 +1,5 @@
+- [ ] Read
+
 # WorkArena: How Capable are Web Agents at Solving Common Knowledge Work Tasks?
 
 **Paper:** arXiv:2403.07718v5 | ICML 2024  

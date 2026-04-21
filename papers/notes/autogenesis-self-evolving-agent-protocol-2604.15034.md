@@ -1,3 +1,5 @@
+- [ ] Read
+
 # Autogenesis: A Self-Evolving Agent Protocol
 
 Source paper: [Autogenesis: A Self-Evolving Agent Protocol](https://arxiv.org/pdf/2604.15034)

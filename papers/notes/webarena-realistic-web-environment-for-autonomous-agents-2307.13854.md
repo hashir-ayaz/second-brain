@@ -1,3 +1,5 @@
+- [ ] Read
+
 # WebArena: A Realistic Web Environment for Building Autonomous Agents
 
 **Paper:** arXiv:2307.13854v4 | **Venue:** ICLR 2024  
